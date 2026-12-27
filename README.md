@@ -10,5 +10,5 @@ Yapay Zeka Topluluğu bünyesinde sosyal medya koordinasyon ekiplerinde aktif ol
 
 ### 📫 İletişim
 - GitHub: [@Leylacokaan](https://github.com/Leylacokaan)
-- Linkedln: [@Leylacokann](www.linkedin.com/in/leyla-çokan-b9339844b)
+- Linkedln: [@Leylacokann](https://www.linkedin.com/in/leyla-%C3%A7okan-b9339844b/)
 - Mail: (cokanleyla@icloud.com)
